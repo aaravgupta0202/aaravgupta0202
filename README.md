@@ -1,33 +1,115 @@
 
 <div align="center">
 
-# Hey, I'm Aarav 👋
+# Aarav Gupta
 
-### Computer Science Student | Developer | Tech Enthusiast
+### Computer Science Engineer | AI & Software Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=550&lines=Building+things+with+code;Game+Development+%F0%9F%8E%AE;Exploring+Autonomous+Systems+%F0%9F%8F%8E;Always+learning+something+new!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Exploring+Autonomous+Vehicles;Developing+AI-powered+applications;Creating+software+that+solves+problems" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/aaravgupta0202)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aarav-gupta-230269375/)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 🎓 Computer Science undergraduate at MIT Manipal
-- 🎮 Interested in Game Development and Software Engineering
-- 🏎️ Part of Formula Manipal Driverless
-- 💻 Exploring algorithms, programming and new technologies
-- 🌱 Always learning and building new projects
+I'm a Computer Science undergraduate at **Manipal Institute of Technology**, interested in building intelligent software, AI-powered applications, and autonomous systems.
+
+- 🏎️ Driverless Engineer at Formula Manipal
+- 🤖 Exploring AI, Agentic AI, LLMs and autonomous systems
+- 💻 Building full-stack applications and developer tools
+- 🎮 Interested in game development and 3D modelling
+- 🌱 Constantly learning, experimenting and building new things
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=java,python,cpp,cs,unity,git,github,linux,vscode,html,css,js&perline=6)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css,react,nodejs,mysql,fastapi,git,github,linux,blender&perline=8)](https://skillicons.dev)
 
 </div>
+
+**Also exploring:** Agentic AI, LLMs, Artificial Intelligence, 3D Modelling, Claude Code and Antigravity.
+
+---
+
+## 🚀 Featured Projects
+
+### 💬 [QuickChat](https://github.com/aaravgupta0202/quickchat)
+
+An open-source, instant and temporary chat application.
+
+- Lightweight and quick chatrooms
+- Customizable chatroom experience
+- Designed to minimize database load
+
+### 📚 [Attendo](https://attendo-mit.netlify.app/)
+
+An instant attendance tracker built for students.
+
+- Browser-cache-based instant responses
+- Import and export attendance data
+- AI-powered quick setup
+- Used by multiple people
+
+### 🧠 CanopyAI
+
+An intelligent developer memory platform that builds a persistent memory graph using Cognee.
+
+- Automatically records issues, development notes and milestones
+- Syncs GitHub repositories with local workspaces
+- Integrates Groq, Gemini and Cerebras LLMs
+- Interactive dashboard for managing projects and visualizing memory graphs
+
+[View Project on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7513130782765301762/)
+
+### 🌐 [Khoj Browser](https://github.com/aaravgupta0202/khoj_browser)
+
+An open-source desktop browser built using Python, PyQt5 and QtWebEngine (Chromium).
+
+- Customizable browser interface
+- Contextual workspaces and advanced tab management
+- Memory-saving tab sleep modes
+- Built-in tracking protection
+- Integrated AI assistant sidebar
+
+---
+
+## 🏎️ Experience
+
+**Formula Manipal — Driverless Engineer**
+*September 2025 – Present*
+
+- Working on an autonomous Formula Student vehicle.
+- Contributed to CARLA simulator integration.
+- Worked on sensor fusion and SLAM using LiDAR and ZED2i Camera.
+- Built an MPC, path planning and mapping algorithm.
+- Tested autonomous systems using EUFS1, EUFS2 and CARLA.
+
+**Verve Systems Pvt. Ltd. — Trainee**
+*June 2025 – July 2025*
+
+- Backend development using FastAPI.
+- Database management using MySQL.
+
+**Manan Shah Institute — Intern & Tutor**
+*April 2025 – July 2025*
+
+- Managed and taught multiple student batches across grades 6–12.
+
+---
+
+## 🏆 Honors & Achievements
+
+- 🥇 1st Place — IIT Gandhinagar AMALGEA Tech-TIC
+- 🏅 Finalist — Meta PyTorch OpenEnv Hackathon × Scaler School of Technology
+- 🥉 3rd Place — MIT Manipal TechTatva iDesign
+- 🎖️ Head Boy — Zydus School for Excellence (2024–2025)
 
 ---
 
@@ -35,11 +117,11 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aaravgupta0202&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaravgupta0202&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="60%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="60%" src="https://streak-stats.demolab.com?user=aaravgupta0202&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -49,23 +131,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<img src="https://raw.githubusercontent.com/aaravgupta0202/aaravgupta0202/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 
 </div>
 
@@ -73,8 +139,8 @@
 
 <div align="center">
 
-### 💭 "Building, breaking, learning, repeating."
+### Building. Experimenting. Improving.
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00F7FF&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=aaravgupta0202&color=00D9FF&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
