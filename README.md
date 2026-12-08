@@ -47,7 +47,7 @@ CS undergrad at **Manipal Institute of Technology**, building agentic AI tools, 
 Click any card for screenshots, videos and details on my [portfolio](https://aarav-cc.netlify.app/).
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/canopyai"><img src="assets/projects/canopyai.webp" alt="CanopyAI"></a><br><b>CanopyAI</b> <sub>· Jun 2026</sub><br>Developer memory that never forgets<br><sub>[Details](https://aarav-cc.netlify.app/#/app/canopyai) · [Launch post](https://www.linkedin.com/feed/update/urn:li:activity:7513130782765301762/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/sidekick"><img src="assets/projects/sidekick.webp" alt="Sidekick"></a><br><b>Sidekick</b> <sub>· Jul 2026</sub><br>Custom remotes for your desktop apps<br><sub>[Details](https://aarav-cc.netlify.app/#/app/sidekick)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/canopyai"><img src="assets/projects/canopyai.webp" alt="CanopyAI"></a><br><b>CanopyAI</b> <sub>· Jun 2026</sub><br>Developer memory that never forgets<br><sub>[Details](https://aarav-cc.netlify.app/#/app/canopyai) · [Launch post](https://www.linkedin.com/feed/update/urn:li:activity:7513130782765301762/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/sidekick"><img src="assets/projects/sidekick.webp" alt="Sidekick"></a><br><b>Sidekick</b> <sub>· Jul 2026</sub><br>Custom remotes for your desktop apps<br><sub>[Details](https://aarav-cc.netlify.app/#/app/sidekick) · [Source](https://github.com/aaravgupta0202/sidekick)</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/khoj"><img src="assets/projects/khoj.webp" alt="Khoj Browser"></a><br><b>Khoj Browser</b> <sub>· Oct 2025</sub><br>Premium, privacy-first desktop browser<br><sub>[Details](https://aarav-cc.netlify.app/#/app/khoj) · [Source](https://github.com/aaravgupta0202/khoj_browser)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/legaloom"><img src="assets/projects/legaloom.webp" alt="LegaLoom-Env"></a><br><b>LegaLoom-Env</b> <sub>· Apr 2026</sub><br>An RL environment for Indian TDS compliance<br><sub>[Details](https://aarav-cc.netlify.app/#/app/legaloom) · [Source](https://github.com/aaravgupta0202/legaloom_env) · [Hugging Face Space](https://huggingface.co/spaces/aarav0202/legaloom-env)</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/telltale"><img src="assets/projects/telltale.webp" alt="TellTale"></a><br><b>TellTale</b> <sub>· Sep 2026</sub><br>Notices when a work account starts behaving differently<br><sub>[Details](https://aarav-cc.netlify.app/#/app/telltale) · [Live demo](https://telltale-mitigata.netlify.app/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/fairlens"><img src="assets/projects/fairlens.webp" alt="FairLens"></a><br><b>FairLens</b> <sub>· Mar 2026</sub><br>Detect hidden bias in any AI response or dataset<br><sub>[Details](https://aarav-cc.netlify.app/#/app/fairlens)</sub></td></tr>
 <tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/attendo"><img src="assets/projects/attendo.webp" alt="Attendo"></a><br><b>Attendo</b> <sub>· Feb 2026</sub><br>Never guess your attendance again<br><sub>[Details](https://aarav-cc.netlify.app/#/app/attendo) · [Open Attendo](https://attendo-mit.netlify.app/) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7494817246137966593/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/quickchat"><img src="assets/projects/quickchat.webp" alt="QuickChat"></a><br><b>QuickChat</b> <sub>· Sep 2025</sub><br>Instant, temporary chat rooms<br><sub>[Details](https://aarav-cc.netlify.app/#/app/quickchat) · [Source](https://github.com/aaravgupta0202/quickchat) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7489547279864020992/)</sub></td></tr>
@@ -89,7 +89,7 @@ Click any card for screenshots, videos and details on my [portfolio](https://aar
 ## 🏆 Honors
 
 - 🥇 **1st Place** · IIT Gandhinagar's AMALGEA Tech-TIC
-- 🏅 **Finalist** · Meta PyTorch OpenEnv Hackathon × Scaler School of Technology, Bangalore (LegaLoom-Env)
+- 🏅 **Finalist** · Meta PyTorch OpenEnv Hackathon x Scaler School of Technology, Bangalore (LegaLoom-Env)
 - 🏅 **Finalist** · CyberForge by MitiGata, Bangalore (TellTale)
 - 🥉 **3rd Place** · MIT Manipal's TechTatva iDesign
 
@@ -99,7 +99,6 @@ Click any card for screenshots, videos and details on my [portfolio](https://aar
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=aaravgupta0202&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aaravgupta0202&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img width="60%" src="https://streak-stats.demolab.com?user=aaravgupta0202&theme=tokyonight&hide_border=true" />
