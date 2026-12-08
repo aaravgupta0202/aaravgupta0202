@@ -1,28 +1,32 @@
-
 <div align="center">
+
+<img src="assets/hero.png" alt="Aarav Gupta" width="720">
 
 # Aarav Gupta
 
-### Computer Science Engineer | AI & Software Developer
+### Developer · AI Engineer · Driverless Engineer · 3D Artist
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Exploring+Autonomous+Vehicles;Developing+AI-powered+applications;Creating+software+that+solves+problems" />
+CS undergrad at **Manipal Institute of Technology**, building agentic AI tools, self-driving software, games and things people actually use.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/aaravgupta0202)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aarav-gupta-230269375/)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;Driverless+software+for+Formula+Student;Agentic+AI+and+developer+tools;Games%2C+3D+and+things+people+use" alt="typing">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-aarav--cc.netlify.app-FFE234?style=for-the-badge&logo=netlify&logoColor=black)](https://aarav-cc.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aarav-gupta-230269375)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://aarav0202.itch.io/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-181717?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](Aarav_Gupta_Resume.pdf)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aarav0202@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About
 
-I'm a Computer Science undergraduate at **Manipal Institute of Technology**, interested in building intelligent software, AI-powered applications, and autonomous systems.
-
-- 🏎️ Driverless Engineer at Formula Manipal
-- 🤖 Exploring AI, Agentic AI, LLMs and autonomous systems
-- 💻 Building full-stack applications and developer tools
-- 🎮 Interested in game development and 3D modelling
-- 🌱 Constantly learning, experimenting and building new things
+- 🏎️ Driverless Engineer at **Formula Manipal**: sensor fusion, SLAM and MPC for a self-driving race car
+- 🤖 Building agentic AI tools and developer platforms
+- 🏆 Finalist at the **Meta PyTorch OpenEnv Hackathon** (LegaLoom-Env) and at **CyberForge by MitiGata, Bangalore** (TellTale)
+- 🎮 Make games and model in Blender
+- 📄 [Download my resume](Aarav_Gupta_Resume.pdf) · 🌐 [See everything on my portfolio](https://aarav-cc.netlify.app/)
 
 ---
 
@@ -30,106 +34,75 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology**, int
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css,react,nodejs,mysql,fastapi,git,github,linux,blender&perline=8)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,rust,html,css,react,nodejs,mysql,fastapi,git,github,linux,blender,unity&perline=9)](https://skillicons.dev)
 
 </div>
 
-**Also exploring:** Agentic AI, LLMs, Artificial Intelligence, 3D Modelling, Claude Code and Antigravity.
+**Also exploring:** agentic AI, LLMs, RL environments, 3D modelling, Claude Code.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 💬 [QuickChat](https://github.com/aaravgupta0202/quickchat)
+Click any card for screenshots, videos and details on my [portfolio](https://aarav-cc.netlify.app/).
 
-An open-source, instant and temporary chat application.
+<table>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/canopyai"><img src="assets/projects/canopyai.webp" alt="CanopyAI"></a><br><b>CanopyAI</b> <sub>· Jun 2026</sub><br>Developer memory that never forgets<br><sub>[Details](https://aarav-cc.netlify.app/#/app/canopyai) · [Launch post](https://www.linkedin.com/feed/update/urn:li:activity:7513130782765301762/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/sidekick"><img src="assets/projects/sidekick.webp" alt="Sidekick"></a><br><b>Sidekick</b> <sub>· Jul 2026</sub><br>Custom remotes for your desktop apps<br><sub>[Details](https://aarav-cc.netlify.app/#/app/sidekick)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/khoj"><img src="assets/projects/khoj.webp" alt="Khoj Browser"></a><br><b>Khoj Browser</b> <sub>· Oct 2025</sub><br>Premium, privacy-first desktop browser<br><sub>[Details](https://aarav-cc.netlify.app/#/app/khoj) · [Source](https://github.com/aaravgupta0202/khoj_browser)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/legaloom"><img src="assets/projects/legaloom.webp" alt="LegaLoom-Env"></a><br><b>LegaLoom-Env</b> <sub>· Apr 2026</sub><br>An RL environment for Indian TDS compliance<br><sub>[Details](https://aarav-cc.netlify.app/#/app/legaloom) · [Source](https://github.com/aaravgupta0202/legaloom_env) · [Hugging Face Space](https://huggingface.co/spaces/aarav0202/legaloom-env)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/telltale"><img src="assets/projects/telltale.webp" alt="TellTale"></a><br><b>TellTale</b> <sub>· Sep 2026</sub><br>Notices when a work account starts behaving differently<br><sub>[Details](https://aarav-cc.netlify.app/#/app/telltale) · [Live demo](https://telltale-mitigata.netlify.app/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/fairlens"><img src="assets/projects/fairlens.webp" alt="FairLens"></a><br><b>FairLens</b> <sub>· Mar 2026</sub><br>Detect hidden bias in any AI response or dataset<br><sub>[Details](https://aarav-cc.netlify.app/#/app/fairlens)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/attendo"><img src="assets/projects/attendo.webp" alt="Attendo"></a><br><b>Attendo</b> <sub>· Feb 2026</sub><br>Never guess your attendance again<br><sub>[Details](https://aarav-cc.netlify.app/#/app/attendo) · [Open Attendo](https://attendo-mit.netlify.app/) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7494817246137966593/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/quickchat"><img src="assets/projects/quickchat.webp" alt="QuickChat"></a><br><b>QuickChat</b> <sub>· Sep 2025</sub><br>Instant, temporary chat rooms<br><sub>[Details](https://aarav-cc.netlify.app/#/app/quickchat) · [Source](https://github.com/aaravgupta0202/quickchat) · [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7489547279864020992/)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/expensify"><img src="assets/projects/expensify.webp" alt="Expensify"></a><br><b>Expensify</b> <sub>· Nov 2026</sub><br>Bank statements in, a clean family ledger out<br><sub>[Details](https://aarav-cc.netlify.app/#/app/expensify)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/engageai"><img src="assets/projects/engageai.webp" alt="EngageAI"></a><br><b>EngageAI</b> <sub>· Jun 2026</sub><br>A living financial twin for SBI customers<br><sub>[Details](https://aarav-cc.netlify.app/#/app/engageai)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/streamvault"><img src="assets/projects/streamvault.webp" alt="StreamVault"></a><br><b>StreamVault</b> <sub>· Apr 2026</sub><br>Movies, TV and live sports in one place<br><sub>[Details](https://aarav-cc.netlify.app/#/app/streamvault) · [Open StreamVault](https://stream-vault-rever.netlify.app/) · [Source](https://github.com/aaravgupta0202/streaming_platform)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/sae"><img src="assets/projects/sae.webp" alt="SAE India Manipal"></a><br><b>SAE India Manipal</b> <sub>· Nov 2026</sub><br>Official website, portal and management system<br><sub>[Details](https://aarav-cc.netlify.app/#/app/sae) · [Visit site](https://saemanipal.in/)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/fm"><img src="assets/projects/fm.webp" alt="Formula Manipal"></a><br><b>Formula Manipal</b> <sub>· Oct 2026</sub><br>Team website and Taskphase recruitment portal<br><sub>[Details](https://aarav-cc.netlify.app/#/app/fm) · [Visit site](https://www.formulamanipal.com/)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/user-management"><img src="assets/projects/user-management.webp" alt="User Management Service"></a><br><b>User Management Service</b> <sub>· Jun 2025</sub><br>Authentication microservice for modern apps<br><sub>[Details](https://aarav-cc.netlify.app/#/app/user-management) · [Source](https://github.com/aaravgupta0202/user_management_service)</sub></td></tr>
+</table>
 
-- Lightweight and quick chatrooms
-- Customizable chatroom experience
-- Designed to minimize database load
+### 🎮 Games
 
-### 📚 [Attendo](https://attendo-mit.netlify.app/)
-
-An instant attendance tracker built for students.
-
-- Browser-cache-based instant responses
-- Import and export attendance data
-- AI-powered quick setup
-- Used by multiple people
-
-### 🧠 CanopyAI
-
-An intelligent developer memory platform that builds a persistent memory graph using Cognee.
-
-- Automatically records issues, development notes and milestones
-- Syncs GitHub repositories with local workspaces
-- Integrates Groq, Gemini and Cerebras LLMs
-- Interactive dashboard for managing projects and visualizing memory graphs
-
-[View Project on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7513130782765301762/)
-
-### 🌐 [Khoj Browser](https://github.com/aaravgupta0202/khoj_browser)
-
-An open-source desktop browser built using Python, PyQt5 and QtWebEngine (Chromium).
-
-- Customizable browser interface
-- Contextual workspaces and advanced tab management
-- Memory-saving tab sleep modes
-- Built-in tracking protection
-- Integrated AI assistant sidebar
+<table>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/bullet"><img src="assets/projects/bullet.webp" alt="Bullet"></a><br><b>Bullet</b> <sub>· 2025</sub><br>Shoot. Then become the bullet.<br><sub>[Details](https://aarav-cc.netlify.app/#/app/bullet) · [Play on itch.io](https://aarav0202.itch.io/bullet)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/verdict"><img src="assets/projects/verdict.webp" alt="Verdict"></a><br><b>Verdict</b> <sub>· Apr 2026</sub><br>Detective Files · Case 01<br><sub>[Details](https://aarav-cc.netlify.app/#/app/verdict) · [Play now](https://verdict-game.netlify.app/)</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/shattered-veil"><img src="assets/projects/shattered-veil.webp" alt="Shattered Veil"></a><br><b>Shattered Veil</b> <sub>· Apr 2026</sub><br>A dark fantasy chronicle<br><sub>[Details](https://aarav-cc.netlify.app/#/app/shattered-veil) · [Play now](https://shattered-veil.netlify.app/)</sub></td><td width="50%"></td></tr>
+</table>
 
 ---
 
 ## 🏎️ Experience
 
-**Formula Manipal — Driverless Engineer**
-*September 2025 – Present*
+**Driverless Engineer — Formula Manipal**  
+*Sep 2025 – Present*
 
-- Working on an autonomous Formula Student vehicle.
-- Contributed to CARLA simulator integration.
-- Worked on sensor fusion and SLAM using LiDAR and ZED2i Camera.
-- Built an MPC, path planning and mapping algorithm.
-- Tested autonomous systems using EUFS1, EUFS2 and CARLA.
+- Part of the team building a self-driving Formula Student vehicle for Manipal Academy of Higher Education's official team.
+- Built our CARLA simulator integration; worked on sensor fusion and SLAM using a LiDAR and ZED2i camera.
+- Developed an MPC controller along with path planning and mapping, tested on EUFS1, EUFS2 and CARLA.
 
-**Verve Systems Pvt. Ltd. — Trainee**
-*June 2025 – July 2025*
+**Trainee — Verve Systems Pvt. Ltd.**  
+*Jun 2025 – Jul 2025*
 
-- Backend development using FastAPI.
-- Database management using MySQL.
+- Worked on backend development with FastAPI and database management with MySQL.
 
-**Manan Shah Institute — Intern & Tutor**
-*April 2025 – July 2025*
+**Intern & Tutor — Manan Shah Institute**  
+*Apr 2025 – Jul 2025*
 
-- Managed and taught multiple student batches across grades 6–12.
+- Managed multiple batches across grades 6 to 12 and conducted classes.
 
 ---
 
-## 🏆 Honors & Achievements
+## 🏆 Honors
 
-- 🥇 1st Place — IIT Gandhinagar AMALGEA Tech-TIC
-- 🏅 Finalist — Meta PyTorch OpenEnv Hackathon × Scaler School of Technology
-- 🥉 3rd Place — MIT Manipal TechTatva iDesign
-- 🎖️ Head Boy — Zydus School for Excellence (2024–2025)
+- 🥇 **1st Place** · IIT Gandhinagar's AMALGEA Tech-TIC
+- 🏅 **Finalist** · Meta PyTorch OpenEnv Hackathon × Scaler School of Technology, Bangalore (LegaLoom-Env)
+- 🏅 **Finalist** · CyberForge by MitiGata, Bangalore (TellTale)
+- 🥉 **3rd Place** · MIT Manipal's TechTatva iDesign
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=aaravgupta0202&show_icons=true&theme=tokyonight&hide_border=true" />
-
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaravgupta0202&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img width="60%" src="https://streak-stats.demolab.com?user=aaravgupta0202&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
 
 <img src="https://raw.githubusercontent.com/aaravgupta0202/aaravgupta0202/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 
@@ -139,7 +112,7 @@ An open-source desktop browser built using Python, PyQt5 and QtWebEngine (Chromi
 
 <div align="center">
 
-### Building. Experimenting. Improving.
+**Building. Experimenting. Improving.**
 
 ![Profile Views](https://komarev.com/ghpvc/?username=aaravgupta0202&color=00D9FF&style=flat-square&label=PROFILE+VIEWS)
 
