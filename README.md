@@ -60,7 +60,6 @@ Click any card for screenshots, videos and details on my [portfolio](https://aar
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/bullet"><img src="assets/projects/bullet.webp" alt="Bullet"></a><br><b>Bullet</b> <sub>· 2025</sub><br>Shoot. Then become the bullet.<br><sub>[Details](https://aarav-cc.netlify.app/#/app/bullet) · [Play on itch.io](https://aarav0202.itch.io/bullet)</sub></td><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/verdict"><img src="assets/projects/verdict.webp" alt="Verdict"></a><br><b>Verdict</b> <sub>· Apr 2026</sub><br>Detective Files · Case 01<br><sub>[Details](https://aarav-cc.netlify.app/#/app/verdict) · [Play now](https://verdict-game.netlify.app/)</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://aarav-cc.netlify.app/#/app/shattered-veil"><img src="assets/projects/shattered-veil.webp" alt="Shattered Veil"></a><br><b>Shattered Veil</b> <sub>· Apr 2026</sub><br>A dark fantasy chronicle<br><sub>[Details](https://aarav-cc.netlify.app/#/app/shattered-veil) · [Play now](https://shattered-veil.netlify.app/)</sub></td><td width="50%"></td></tr>
 </table>
 
 ---
