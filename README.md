@@ -90,6 +90,8 @@ Click any card for screenshots, videos and details on my [portfolio](https://aar
 ## 🏆 Honors
 
 - 🥇 **1st Place** · IIT Gandhinagar's AMALGEA Tech-TIC
+- 🥇 **1st Place** · Triad Tactics, TechTatva '26, MIT Manipal
+- 🥈 **2nd Place** · Prompt Arena, TechTatva '26, MIT Manipal
 - 🏅 **Finalist** · Meta PyTorch OpenEnv Hackathon x Scaler School of Technology, Bangalore (LegaLoom-Env)
 - 🏅 **Finalist** · CyberForge by MitiGata, Bangalore (TellTale)
 - 🥉 **3rd Place** · MIT Manipal's TechTatva iDesign
