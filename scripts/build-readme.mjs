@@ -67,7 +67,7 @@ const show = (x) => x.github !== false;
 
 const exp = experience.map((e) => `**${e.role} — ${e.org}**  \n*${e.period}*\n\n${(e.points || []).map((p) => `- ${p}`).join('\n')}`).join('\n\n');
 const icons = { trophy: '🥇', medal: '🥉', star: '🏅', badge: '🎖️' };
-const honors = awards.map((a) => `- ${icons[a.icon] || '🏅'} **${a.title}** · ${a.event}`).join('\n');
+const honors = awards.map((a) => `- ${/^2nd/i.test(a.title) ? '🥈' : icons[a.icon] || '🏅'} **${a.title}** · ${a.event}`).join('\n');
 
 let md = fs.readFileSync('scripts/README.template.md', 'utf8');
 md = md.replace('<!--PROJECTS-->', await grid(projects.filter(show)))
