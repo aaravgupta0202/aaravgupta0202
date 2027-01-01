@@ -47,10 +47,12 @@ async function cell(a) {
     try { fs.writeFileSync(rel, await getFile(src)); keep.add(path.basename(rel)); img = `<a href="${SITE}/#/app/${a.id}"><img src="${rel}" alt="${esc(a.name)}"></a><br>`; }
     catch (e) { console.warn('image failed', a.id, e.message); }
   }
-  const links = [`[Details](${SITE}/#/app/${a.id})`];
+  // HTML links: GitHub does not read Markdown inside a table cell
+  const link = (label, url) => `<a href="${esc(url)}">${esc(label)}</a>`;
+  const links = [link('Details', `${SITE}/#/app/${a.id}`)];
   for (const l of a.links || []) {
     if (/github\.com/.test(l.url) && !(await isPublicRepo(l.url))) continue;
-    links.push(`[${l.label}](${l.url})`);
+    links.push(link(l.label, l.url));
   }
   return `<td width="50%" valign="top">${img}<b>${esc(a.name)}</b>${a.started ? ` <sub>· ${esc(a.started)}</sub>` : ''}<br>${esc(a.subtitle)}<br><sub>${links.join(' · ')}</sub></td>`;
 }
